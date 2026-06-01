@@ -1,0 +1,29 @@
+{
+  "name": "catch-doll-admin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test:freight": "node scripts/verify-freight-confirm-contract.js",
+    "test:fund": "node scripts/verify-merchant-fund-contract.js",
+    "test:home-decoration": "node scripts/verify-home-decoration-contract.js",
+    "test:config-impact": "node scripts/verify-config-impact-contract.js",
+    "test:goods-quality": "node scripts/verify-goods-quality-contract.js",
+    "test:dashboard-todo": "node scripts/verify-dashboard-todo-contract.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.2",
+    "axios": "^1.6.5",
+    "element-plus": "^2.5.3",
+    "pinia": "^2.1.7",
+    "vue": "^3.4.15",
+    "vue-router": "^4.2.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.3",
+    "vite": "^5.0.11"
+  }
+}

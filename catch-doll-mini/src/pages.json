@@ -1,0 +1,48 @@
+{
+  "pages": [
+    { "path": "pages/index/index", "style": { "navigationBarTitleText": "商城首页" } },
+    { "path": "pages/category/category", "style": { "navigationBarTitleText": "分类" } },
+    { "path": "pages/goods/detail", "style": { "navigationBarTitleText": "商品详情" } },
+    { "path": "pages/cart/cart", "style": { "navigationBarTitleText": "购物车" } },
+    { "path": "pages/order/confirm", "style": { "navigationBarTitleText": "确认订单" } },
+    { "path": "pages/order/list", "style": { "navigationBarTitleText": "我的订单" } },
+    { "path": "pages/order/detail", "style": { "navigationBarTitleText": "订单详情" } },
+    { "path": "pages/login/login", "style": { "navigationBarTitleText": "登录" } },
+    { "path": "pages/address/list", "style": { "navigationBarTitleText": "收货地址" } },
+    { "path": "pages/refund/apply", "style": { "navigationBarTitleText": "申请售后" } },
+    { "path": "pages/message/list", "style": { "navigationBarTitleText": "消息中心", "enablePullDownRefresh": true } },
+    { "path": "pages/message/detail", "style": { "navigationBarTitleText": "消息详情" } },
+    { "path": "pages/mine/mine", "style": { "navigationBarTitleText": "我的" } }
+  ],
+  "tabBar": {
+    "color": "#6b7280",
+    "selectedColor": "#ff5a1f",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/首页-普通状态.png",
+        "selectedIconPath": "static/首页-选中.png"
+      },
+      {
+        "pagePath": "pages/category/category",
+        "text": "分类",
+        "iconPath": "static/分类-普通状态.png",
+        "selectedIconPath": "static/分类-选中.png"
+      },
+      {
+        "pagePath": "pages/cart/cart",
+        "text": "购物车",
+        "iconPath": "static/购物车空-普通状态.png",
+        "selectedIconPath": "static/购物车-选中.png"
+      },
+      {
+        "pagePath": "pages/mine/mine",
+        "text": "我的",
+        "iconPath": "static/我的-普通状态.png",
+        "selectedIconPath": "static/我的-选中.png"
+      }
+    ]
+  }
+}

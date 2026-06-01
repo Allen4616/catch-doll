@@ -1,0 +1,11 @@
+com\catchdoll\server\data\SeedDataCoverageTest.class
+com\catchdoll\server\controller\FileControllerTest.class
+com\catchdoll\server\service\OrderServiceReliabilityTest.class
+com\catchdoll\server\controller\RefundControllerTest.class
+com\catchdoll\server\service\payment\WechatPayServiceTest.class
+com\catchdoll\server\controller\HomeModuleControllerTest.class
+com\catchdoll\server\controller\MerchantControllerTest.class
+com\catchdoll\server\service\AuthServiceAccessControlTest.class
+com\catchdoll\server\security\SecurityConfigurationReviewTest.class
+com\catchdoll\server\service\MerchantFundServiceTest.class
+com\catchdoll\server\service\payment\WechatPayServiceTest$1.class

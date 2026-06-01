@@ -1,0 +1,1 @@
+import{r as e}from"./request-CCdJcSK8.js";function r(){return e({url:"/notice/list",method:"get"})}function u(t){return e({url:"/notice/add",method:"post",data:t})}function n(t){return e({url:"/notice/update",method:"put",data:t})}function i(t){return e({url:"/notice/delete",method:"delete",params:{id:t}})}export{u as a,i as d,r as g,n as u};

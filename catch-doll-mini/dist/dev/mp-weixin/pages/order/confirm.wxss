@@ -1,0 +1,144 @@
+
+.confirm-page.data-v-36cb8dad {
+  padding-bottom: 140rpx;
+}
+.address-card.data-v-36cb8dad,
+.split-order.data-v-36cb8dad {
+  margin-bottom: 20rpx;
+}
+.split-order.data-v-36cb8dad {
+  background: #fff7ed;
+  border-color: #fed7aa;
+}
+.section-title.data-v-36cb8dad {
+  margin-bottom: 16rpx;
+  color: #1f2937;
+  font-size: 30rpx;
+  font-weight: 800;
+}
+.address-detail.data-v-36cb8dad {
+  margin-top: 8rpx;
+}
+.goods-row.data-v-36cb8dad {
+  display: flex;
+  gap: 18rpx;
+  padding: 18rpx 0;
+  border-top: 1rpx solid #edf0f5;
+}
+.goods-row.data-v-36cb8dad:first-of-type {
+  border-top: 0;
+}
+.goods-image.data-v-36cb8dad {
+  flex: 0 0 auto;
+}
+.goods-info.data-v-36cb8dad {
+  flex: 1;
+  min-width: 0;
+}
+.goods-title.data-v-36cb8dad {
+  font-size: 28rpx;
+  line-height: 40rpx;
+}
+.amount-row.data-v-36cb8dad {
+  display: flex;
+  justify-content: space-between;
+  padding: 10rpx 0;
+  color: #374151;
+  font-size: 28rpx;
+}
+.pay-actions.data-v-36cb8dad {
+  display: flex;
+  gap: 16rpx;
+  margin: 12rpx 0 18rpx;
+}
+.pay-option.data-v-36cb8dad {
+  padding: 12rpx 22rpx;
+  color: #6b7280;
+  background: #f3f4f6;
+  border-radius: 999rpx;
+  font-size: 26rpx;
+}
+.pay-option.active.data-v-36cb8dad {
+  color: #fff;
+  background: #ff5a1f;
+}
+.coupon-list.data-v-36cb8dad {
+  margin: 16rpx 0;
+}
+.coupon-title.data-v-36cb8dad {
+  margin-bottom: 10rpx;
+  color: #374151;
+  font-size: 28rpx;
+  font-weight: 800;
+}
+.coupon-item.data-v-36cb8dad {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10rpx;
+  padding: 14rpx 18rpx;
+  color: #92400e;
+  background: #fff7ed;
+  border: 1rpx solid #fed7aa;
+  border-radius: 8rpx;
+  font-size: 26rpx;
+}
+.coupon-item.active.data-v-36cb8dad {
+  color: #ff5a1f;
+  border-color: #ff5a1f;
+  background: #fff1e8;
+}
+.coupon-warning.data-v-36cb8dad {
+  margin: 10rpx 0;
+  color: #b45309;
+  font-size: 24rpx;
+  line-height: 34rpx;
+}
+.amount-strong.data-v-36cb8dad {
+  margin-top: 8rpx;
+  padding-top: 16rpx;
+  border-top: 1rpx solid #edf0f5;
+  font-weight: 900;
+}
+.remark-input.data-v-36cb8dad {
+  width: 100%;
+  min-height: 120rpx;
+  margin-top: 18rpx;
+  padding: 18rpx;
+  font-size: 26rpx;
+  background: #f8fafc;
+  border-radius: 8rpx;
+  box-sizing: border-box;
+}
+.submit-error.data-v-36cb8dad {
+  display: flex;
+  justify-content: space-between;
+  gap: 16rpx;
+  margin-top: 16rpx;
+  color: #dc2626;
+  font-size: 26rpx;
+}
+.retry-link.data-v-36cb8dad {
+  flex: 0 0 auto;
+  color: #ff5a1f;
+  font-weight: 800;
+}
+.footer.data-v-36cb8dad {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16rpx;
+  padding: 18rpx 24rpx calc(18rpx + env(safe-area-inset-bottom));
+  background: #fff;
+  border-top: 1rpx solid #edf0f5;
+}
+.footer .button.data-v-36cb8dad {
+  min-width: 240rpx;
+}
+.total-price.data-v-36cb8dad {
+  font-size: 38rpx;
+}

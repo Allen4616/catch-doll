@@ -1,0 +1,1 @@
+import{r as e}from"./request-CCdJcSK8.js";function n(t){return e({url:"/refund/merchant/handle",method:"post",data:t})}function u(t){return e({url:"/refund/admin/list",method:"get",params:t})}function a(t){return e({url:"/refund/admin/arbitrate",method:"post",data:t})}export{a,u as g,n as h};

@@ -1,0 +1,14 @@
+
+.refund-head.data-v-97a570ac,
+.refund-form.data-v-97a570ac {
+  padding: 24rpx;
+  background: #fff;
+  border: 1rpx solid #edf0f5;
+  border-radius: 8rpx;
+  box-shadow: 0 10rpx 28rpx rgba(15, 23, 42, 0.05);
+}
+.refund-head.data-v-97a570ac {
+  margin-bottom: 20rpx;
+  border-color: #ffe2d4;
+  background: #fff7f2;
+}

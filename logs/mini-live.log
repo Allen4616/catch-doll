@@ -1,0 +1,7 @@
+
+> catch-doll-mini@1.0.0 dev:mp-weixin
+> uni -p mp-weixin
+
+os - 找不到别名。
+Please note that in running mode, due to log output, sourcemap, and uncompressed source code, the performance and package size are not as good as release mode.To officially release, please click the release menu or use the cli release command to release
+Compiling...

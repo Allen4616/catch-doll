@@ -1,0 +1,1 @@
+import{r}from"./request-CCdJcSK8.js";function a(){return r({url:"/admin/dashboard/overview",method:"get"})}function o(){return r({url:"/admin/dashboard/todo",method:"get"})}function t(){return r({url:"/admin/dashboard/trend",method:"get"})}export{o as a,t as b,a as g};

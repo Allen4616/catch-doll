@@ -1,0 +1,5 @@
+# Created at 2026-05-21T10:50:10.872
+Boot Manifest-JAR contains absolute paths in classpath 'D:\codex_proj\catch-doll\catch-doll-server\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+

@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "description": "Database script execution order and integrity manifest.",
+  "scripts": [
+    {
+      "order": 1,
+      "file": "init.sql",
+      "type": "baseline",
+      "sha256": "97752E993D7562BBBBEA59986B935FAB72F66146E5752367AFCF0ED4FEF65817"
+    },
+    {
+      "order": 2,
+      "file": "upgrade_goods_fields.sql",
+      "type": "upgrade",
+      "sha256": "B1FF60F0C0F5E7FBA860D259CDB08803D2214FB77BFFD328CAA03C63A73A6413"
+    },
+    {
+      "order": 3,
+      "file": "upgrade_group_buy.sql",
+      "type": "upgrade",
+      "sha256": "BA9F9D7033EA9DCC01F98E00F51026B52FF986C78108CADDA8DFC7D89386E7A7"
+    },
+    {
+      "order": 4,
+      "file": "upgrade_points_goods.sql",
+      "type": "upgrade",
+      "sha256": "B18832C7C88FB627852543DA2D44F52CEF923CED3C7B5738E764479BC1ABAD7D"
+    },
+    {
+      "order": 5,
+      "file": "upgrade_seckill.sql",
+      "type": "upgrade",
+      "sha256": "CAE84B33318D6FA88F45D606C15DC958008C1D33A08B88342AB32953F02DF592"
+    },
+    {
+      "order": 6,
+      "file": "upgrade_v2_phase1.sql",
+      "type": "upgrade",
+      "sha256": "0A6693E528A17CA33B1D1F460B0F2E16A7C2D2E9A95254C421B4154EC56BF868"
+    },
+    {
+      "order": 7,
+      "file": "upgrade_home_module.sql",
+      "type": "upgrade",
+      "sha256": "DE5934610EF81A00B6E696D31812A25F91E65E59D6827E68A488EAEA49AD0C83"
+    }
+  ]
+}

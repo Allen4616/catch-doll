@@ -1,0 +1,196 @@
+
+.address-page.data-v-b9746c2a {
+  padding-bottom: 140rpx;
+}
+.mode-tip.data-v-b9746c2a {
+  margin-bottom: 20rpx;
+  padding: 18rpx 22rpx;
+  color: #4b5563;
+  font-size: 26rpx;
+  line-height: 38rpx;
+  background: #ffffff;
+  border: 1rpx solid #edf0f5;
+  border-radius: 16rpx;
+}
+.mode-tip.select.data-v-b9746c2a {
+  color: #92400e;
+  background: #fff7ed;
+  border-color: #fed7aa;
+}
+.address-list.data-v-b9746c2a {
+  display: flex;
+  flex-direction: column;
+  gap: 18rpx;
+}
+.address-item.data-v-b9746c2a {
+  padding: 22rpx;
+}
+.address-item.selected.data-v-b9746c2a {
+  border-color: #ff5a1f;
+}
+.address-main.data-v-b9746c2a {
+  display: flex;
+  gap: 18rpx;
+}
+.select-dot.data-v-b9746c2a {
+  flex: 0 0 auto;
+  width: 34rpx;
+  height: 34rpx;
+  margin-top: 8rpx;
+  border: 2rpx solid #d0d5dd;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+.select-dot.active.data-v-b9746c2a {
+  border: 10rpx solid #ff5a1f;
+}
+.address-content.data-v-b9746c2a {
+  flex: 1;
+  min-width: 0;
+}
+.address-header.data-v-b9746c2a {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12rpx;
+}
+.phone.data-v-b9746c2a {
+  color: #667085;
+  font-size: 26rpx;
+}
+.default-tag.data-v-b9746c2a {
+  padding: 4rpx 12rpx;
+  color: #ff5a1f;
+  font-size: 22rpx;
+  background: #fff1e8;
+  border-radius: 999rpx;
+}
+.address-detail.data-v-b9746c2a {
+  margin-top: 10rpx;
+  line-height: 38rpx;
+}
+.address-actions.data-v-b9746c2a {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 20rpx;
+  margin-top: 20rpx;
+  padding-top: 18rpx;
+  border-top: 1rpx solid #edf0f5;
+}
+.action-link.data-v-b9746c2a {
+  color: #4b5563;
+  font-size: 26rpx;
+}
+.action-link.danger.data-v-b9746c2a {
+  color: #f04438;
+}
+.address-skeleton.data-v-b9746c2a {
+  display: flex;
+  flex-direction: column;
+  gap: 18rpx;
+}
+.skeleton-card.data-v-b9746c2a {
+  height: 168rpx;
+  background: #eef2f6;
+  border-radius: 16rpx;
+}
+.empty-icon.data-v-b9746c2a {
+  width: 76rpx;
+  height: 76rpx;
+  margin: 0 auto 16rpx;
+  color: #ff5a1f;
+  line-height: 72rpx;
+  text-align: center;
+  font-size: 48rpx;
+  background: #fff1e8;
+  border-radius: 50%;
+}
+.address-editor.data-v-b9746c2a {
+  padding-bottom: 130rpx;
+}
+.editor-title.data-v-b9746c2a {
+  margin-bottom: 20rpx;
+  color: #1d2939;
+  font-size: 34rpx;
+  font-weight: 900;
+}
+.address-form.data-v-b9746c2a {
+  padding: 24rpx;
+  background: #fff;
+  border: 1rpx solid #edf0f5;
+  border-radius: 16rpx;
+  box-shadow: 0 10rpx 28rpx rgba(15, 23, 42, 0.05);
+}
+.field.data-v-b9746c2a {
+  margin-bottom: 18rpx;
+}
+.field-label.data-v-b9746c2a {
+  margin-bottom: 10rpx;
+  color: #344054;
+  font-size: 26rpx;
+  font-weight: 700;
+}
+.input.error.data-v-b9746c2a,
+.textarea.error.data-v-b9746c2a {
+  border: 1rpx solid #f04438;
+}
+.textarea.data-v-b9746c2a {
+  width: 100%;
+  min-height: 144rpx;
+  padding: 18rpx;
+  color: #1d2939;
+  font-size: 28rpx;
+  background: #f8fafc;
+  border: 1rpx solid transparent;
+  border-radius: 8rpx;
+  box-sizing: border-box;
+}
+.field-error.data-v-b9746c2a {
+  margin-top: 8rpx;
+  color: #f04438;
+  font-size: 22rpx;
+}
+.field-grid.data-v-b9746c2a {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12rpx;
+}
+.default-row.data-v-b9746c2a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18rpx;
+  padding-top: 12rpx;
+  border-top: 1rpx solid #edf0f5;
+}
+.default-title.data-v-b9746c2a {
+  color: #1d2939;
+  font-size: 28rpx;
+  font-weight: 800;
+}
+.editor-footer.data-v-b9746c2a,
+.fixed-footer.data-v-b9746c2a {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 10;
+  display: flex;
+  gap: 16rpx;
+  padding: 18rpx 24rpx calc(18rpx + env(safe-area-inset-bottom));
+  background: #fff;
+  border-top: 1rpx solid #edf0f5;
+}
+.editor-footer .button.data-v-b9746c2a,
+.fixed-footer .button.data-v-b9746c2a {
+  flex: 1;
+}
+.button.ghost.data-v-b9746c2a {
+  color: #4b5563;
+  background: #f3f4f6;
+}
+.button.disabled.data-v-b9746c2a {
+  color: #98a2b3;
+  background: #eaecf0;
+}

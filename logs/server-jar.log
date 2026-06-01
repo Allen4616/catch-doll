@@ -1,0 +1,47 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2026-05-27T23:25:07.138+08:00  INFO 61916 --- [catch-doll-server] [           main] c.catchdoll.server.CatchDollApplication  : Starting CatchDollApplication v1.0.0 using Java 25.0.2 with PID 61916 (D:\codex_proj\catch-doll\catch-doll-server\target\catch-doll-server-1.0.0.jar started by ALLEN in D:\codex_proj\catch-doll\catch-doll-server)
+2026-05-27T23:25:07.140+08:00  INFO 61916 --- [catch-doll-server] [           main] c.catchdoll.server.CatchDollApplication  : The following 1 profile is active: "dev"
+2026-05-27T23:25:07.934+08:00  INFO 61916 --- [catch-doll-server] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-27T23:25:07.936+08:00  INFO 61916 --- [catch-doll-server] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-05-27T23:25:07.972+08:00  INFO 61916 --- [catch-doll-server] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 23 ms. Found 0 Redis repository interfaces.
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.apache.tomcat.jni.Library in an unnamed module (jar:nested:/D:/codex_proj/catch-doll/catch-doll-server/target/catch-doll-server-1.0.0.jar/!BOOT-INF/lib/tomcat-embed-core-10.1.16.jar!/)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+2026-05-27T23:25:08.663+08:00  INFO 61916 --- [catch-doll-server] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-27T23:25:08.673+08:00  INFO 61916 --- [catch-doll-server] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-27T23:25:08.674+08:00  INFO 61916 --- [catch-doll-server] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-05-27T23:25:08.717+08:00  INFO 61916 --- [catch-doll-server] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-27T23:25:08.718+08:00  INFO 61916 --- [catch-doll-server] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1513 ms
+2026-05-27T23:25:08.747+08:00  INFO 61916 --- [catch-doll-server] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-27T23:25:09.019+08:00  INFO 61916 --- [catch-doll-server] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:catch_doll user=SA
+2026-05-27T23:25:09.021+08:00  INFO 61916 --- [catch-doll-server] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-27T23:25:09.033+08:00  INFO 61916 --- [catch-doll-server] [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:catch_doll'
+Logging initialized using 'class org.apache.ibatis.logging.stdout.StdOutImpl' adapter.
+Initialization Sequence datacenterId:3 workerId:16
+ _ _   |_  _ _|_. ___ _ |    _ 
+| | |\/|_)(_| | |_\  |_)||_|_\ 
+     /               |         
+                        3.5.5 
+2026-05-27T23:25:10.481+08:00  WARN 61916 --- [catch-doll-server] [           main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 5e40da80-14b6-4986-a5ed-bec2c117ce24
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-05-27T23:25:10.748+08:00  INFO 61916 --- [catch-doll-server] [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@1dcca426, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@e6e5da4, org.springframework.security.web.context.SecurityContextHolderFilter@5dacf18d, org.springframework.security.web.header.HeaderWriterFilter@3593e074, org.springframework.web.filter.CorsFilter@5175d9ad, org.springframework.security.web.authentication.logout.LogoutFilter@3eedd0e3, com.catchdoll.server.security.JwtAuthenticationFilter@6b063470, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@6f52a229, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@3fe98084, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@720c8f80, org.springframework.security.web.session.SessionManagementFilter@6c1e40d9, org.springframework.security.web.access.ExceptionTranslationFilter@2336cd91, org.springframework.security.web.access.intercept.AuthorizationFilter@45eacb70]
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by io.netty.util.internal.PlatformDependent0$4 (jar:nested:/D:/codex_proj/catch-doll/catch-doll-server/target/catch-doll-server-1.0.0.jar/!BOOT-INF/lib/netty-common-4.1.101.Final.jar!/)
+WARNING: Please consider reporting this to the maintainers of class io.netty.util.internal.PlatformDependent0$4
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+2026-05-27T23:25:11.204+08:00  INFO 61916 --- [catch-doll-server] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-05-27T23:25:11.209+08:00  INFO 61916 --- [catch-doll-server] [           main] c.catchdoll.server.CatchDollApplication  : Started CatchDollApplication in 4.449 seconds (process running for 4.845)

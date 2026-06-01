@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>抓娃娃商城电商化 UI 预览</title>
+  <style>
+    :root {
+      --primary: #ff5a1f;
+      --primary-dark: #e64512;
+      --primary-soft: #fff1e8;
+      --orange: #ff8a3d;
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --title: #1f2937;
+      --text: #4b5563;
+      --muted: #9ca3af;
+      --line: #edf0f5;
+      --success: #16a34a;
+      --warning: #f59e0b;
+      --danger: #ef4444;
+      --info: #2563eb;
+      --shadow: 0 8px 24px rgba(15, 23, 42, 0.07);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--text);
+      background: var(--bg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+    }
+
+    .page {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 28px;
+    }
+
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 28px;
+      color: #fff;
+      background: linear-gradient(135deg, var(--primary), var(--orange));
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+    }
+
+    h1, h2, h3, p { margin-top: 0; }
+    h1, h2, h3 { color: var(--title); letter-spacing: 0; }
+    .hero h1 { color: #fff; margin-bottom: 8px; font-size: 30px; }
+    .hero p { max-width: 740px; margin-bottom: 0; color: rgba(255,255,255,.9); line-height: 1.7; }
+    .pill { align-self: flex-start; padding: 10px 16px; border: 1px solid rgba(255,255,255,.36); border-radius: 999px; background: rgba(255,255,255,.16); }
+    .section { margin-top: 28px; }
+    .section h2 { margin-bottom: 16px; font-size: 22px; }
+
+    .preview-grid {
+      display: grid;
+      grid-template-columns: 1.5fr .86fr;
+      gap: 22px;
+      align-items: start;
+    }
+
+    .admin-shell {
+      display: grid;
+      grid-template-columns: 210px 1fr;
+      min-height: 620px;
+      overflow: hidden;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+    }
+
+    .sidebar {
+      padding: 18px 14px;
+      color: #d1d5db;
+      background: #1f2937;
+    }
+
+    .logo {
+      padding: 10px 12px 18px;
+      color: #fff;
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 4px 0;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    .nav-item.active {
+      color: #fff;
+      background: rgba(255, 90, 31, .18);
+      box-shadow: inset 3px 0 0 var(--primary);
+    }
+
+    .admin-main { background: var(--bg); }
+    .admin-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 22px;
+      background: #fff;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .admin-header h3 { margin: 0; font-size: 18px; }
+    .admin-content { padding: 22px; }
+
+    .metric-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .metric-card, .panel, .phone-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+    }
+
+    .metric-card { padding: 16px; }
+    .metric-label { color: var(--muted); font-size: 13px; }
+    .metric-value { margin-top: 8px; color: var(--title); font-size: 26px; font-weight: 800; }
+    .metric-note { margin-top: 6px; color: var(--primary); font-size: 12px; }
+
+    .panel { margin-top: 16px; padding: 16px; }
+    .panel-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+    .panel-head h3 { margin: 0; font-size: 16px; }
+
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+    .tab {
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: #f3f4f6;
+      color: var(--text);
+      font-size: 13px;
+    }
+    .tab.active { color: var(--primary); background: var(--primary-soft); font-weight: 700; }
+
+    .task-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .task { padding: 14px; border-radius: 8px; background: #fff8f3; border: 1px solid #ffe0cc; }
+    .task strong { display: block; color: var(--title); margin-bottom: 6px; }
+    .task span { color: var(--primary); font-weight: 800; }
+
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th { text-align: left; color: var(--muted); font-weight: 600; background: #fafafa; }
+    th, td { padding: 12px 10px; border-bottom: 1px solid var(--line); }
+    .price { color: var(--primary); font-weight: 800; }
+    .tag { display: inline-flex; padding: 4px 8px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+    .tag.orange { color: var(--primary); background: var(--primary-soft); }
+    .tag.green { color: var(--success); background: #eaf8ef; }
+    .tag.yellow { color: #b45309; background: #fff7d6; }
+    .tag.blue { color: var(--info); background: #eaf1ff; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px 12px;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #fff;
+      background: var(--primary);
+    }
+    .btn.secondary { color: var(--text); background: #fff; border-color: var(--line); }
+
+    .phone {
+      max-width: 390px;
+      margin: 0 auto;
+      padding: 14px;
+      border-radius: 30px;
+      background: #111827;
+      box-shadow: var(--shadow);
+    }
+    .phone-screen {
+      overflow: hidden;
+      min-height: 620px;
+      border-radius: 22px;
+      background: var(--bg);
+    }
+    .phone-head {
+      padding: 18px 16px 12px;
+      color: #fff;
+      background: linear-gradient(135deg, var(--primary), var(--orange));
+    }
+    .search {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 14px;
+      padding: 10px 12px;
+      color: var(--muted);
+      background: #fff;
+      border-radius: 999px;
+      font-size: 13px;
+    }
+    .phone-body { padding: 12px; }
+    .banner {
+      height: 112px;
+      padding: 18px;
+      color: #fff;
+      background: linear-gradient(135deg, #ff8a3d, #ff5a1f);
+      border-radius: 16px;
+    }
+    .category-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 12px; }
+    .cat { padding: 10px 4px; text-align: center; background: #fff; border-radius: 14px; font-size: 12px; }
+    .cat-icon { width: 34px; height: 34px; margin: 0 auto 6px; border-radius: 12px; background: var(--primary-soft); }
+
+    .goods-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 12px; }
+    .goods-card { overflow: hidden; background: #fff; border-radius: 16px; box-shadow: 0 8px 24px rgba(31,41,55,.06); }
+    .goods-img { height: 128px; background: linear-gradient(135deg, #ffe7d8, #fff6ef); }
+    .goods-info { padding: 10px; }
+    .goods-name { min-height: 36px; color: var(--title); font-size: 13px; font-weight: 700; line-height: 1.35; }
+    .goods-meta { margin-top: 6px; color: var(--muted); font-size: 11px; }
+
+    .buy-bar {
+      display: grid;
+      grid-template-columns: 58px 1fr 1fr;
+      gap: 8px;
+      align-items: center;
+      margin-top: 12px;
+      padding: 10px;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 -6px 18px rgba(31,41,55,.06);
+    }
+    .icon-btn { text-align: center; color: var(--muted); font-size: 12px; }
+    .buy-bar .btn { border-radius: 999px; }
+    .buy-bar .btn.cart { background: var(--orange); }
+
+    .profile {
+      margin-top: 12px;
+      padding: 16px;
+      color: #fff;
+      background: linear-gradient(135deg, var(--primary), var(--orange));
+      border-radius: 16px;
+    }
+    .quick-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 12px; }
+    .quick { padding: 10px 4px; text-align: center; border-radius: 14px; background: #fff; font-size: 12px; }
+
+    @media (max-width: 980px) {
+      .preview-grid { grid-template-columns: 1fr; }
+      .admin-shell { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+      .metric-grid, .task-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 560px) {
+      .page { padding: 16px; }
+      .hero { flex-direction: column; align-items: flex-start; }
+      .metric-grid, .task-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div>
+        <h1>抓娃娃商城 UI 电商化改造</h1>
+        <p>后台从传统管理台调整为电商运营工作台，小程序从基础商品列表调整为更清晰的商城导购体验。主色统一为暖橙红，突出商品、价格、订单、履约和购买行动。</p>
+      </div>
+      <div class="pill">第一期：低风险视觉与交互改造</div>
+    </section>
+
+    <section class="section preview-grid">
+      <div>
+        <h2>管理后台方向</h2>
+        <div class="admin-shell">
+          <aside class="sidebar">
+            <div class="logo">抓娃娃商城</div>
+            <div class="nav-item active">📊 运营首页</div>
+            <div class="nav-item">🛍 商品管理</div>
+            <div class="nav-item">📦 订单管理</div>
+            <div class="nav-item">💳 对公收款</div>
+            <div class="nav-item">🏪 商家经营</div>
+            <div class="nav-item">📈 数据统计</div>
+          </aside>
+          <div class="admin-main">
+            <header class="admin-header">
+              <h3>运营首页</h3>
+              <div><span class="tag orange">管理员</span> <button class="btn secondary">退出</button></div>
+            </header>
+            <div class="admin-content">
+              <div class="metric-grid">
+                <div class="metric-card"><div class="metric-label">今日 GMV</div><div class="metric-value">¥86,420</div><div class="metric-note">较昨日 +12%</div></div>
+                <div class="metric-card"><div class="metric-label">待发货</div><div class="metric-value">28</div><div class="metric-note">优先处理</div></div>
+                <div class="metric-card"><div class="metric-label">待确认收款</div><div class="metric-value">9</div><div class="metric-note">对公转账</div></div>
+                <div class="metric-card"><div class="metric-label">售后处理中</div><div class="metric-value">6</div><div class="metric-note">需仲裁 2</div></div>
+              </div>
+
+              <div class="panel">
+                <div class="panel-head">
+                  <h3>待办任务</h3>
+                  <button class="btn secondary">查看全部</button>
+                </div>
+                <div class="task-grid">
+                  <div class="task"><strong>订单履约</strong><span>28</span> 个待发货订单</div>
+                  <div class="task"><strong>资金审核</strong><span>9</span> 笔对公待确认</div>
+                  <div class="task"><strong>售后仲裁</strong><span>2</span> 个高风险售后</div>
+                </div>
+              </div>
+
+              <div class="panel">
+                <div class="panel-head">
+                  <h3>订单管理</h3>
+                  <div class="tabs">
+                    <span class="tab active">全部</span>
+                    <span class="tab">待付款</span>
+                    <span class="tab">待发货</span>
+                    <span class="tab">待收货</span>
+                    <span class="tab">退款中</span>
+                  </div>
+                </div>
+                <table>
+                  <thead>
+                    <tr><th>订单</th><th>买家</th><th>金额</th><th>状态</th><th>操作</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>CD20260520001</td><td>上海电玩城采购</td><td class="price">¥12,800</td><td><span class="tag orange">待发货</span></td><td><button class="btn">处理</button></td></tr>
+                    <tr><td>CD20260520002</td><td>杭州商户</td><td class="price">¥39,600</td><td><span class="tag yellow">待确认收款</span></td><td><button class="btn">确认</button></td></tr>
+                    <tr><td>CD20260520003</td><td>广州客户</td><td class="price">¥8,900</td><td><span class="tag blue">待收货</span></td><td><button class="btn secondary">详情</button></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h2>小程序方向</h2>
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="phone-head">
+              <h3 style="color:#fff;margin-bottom:4px;">抓娃娃设备商城</h3>
+              <div style="font-size:13px;opacity:.9;">认证设备 · 对公交易 · 全国发货</div>
+              <div class="search">🔍 搜索品牌、型号、地区</div>
+            </div>
+            <div class="phone-body">
+              <div class="banner">
+                <strong>二手娃娃机精选</strong>
+                <p style="margin:8px 0 0;color:rgba(255,255,255,.86);font-size:13px;">验机认证，支持对公转账</p>
+              </div>
+              <div class="category-row">
+                <div class="cat"><div class="cat-icon"></div>精品整机</div>
+                <div class="cat"><div class="cat-icon"></div>配件耗材</div>
+                <div class="cat"><div class="cat-icon"></div>认证设备</div>
+                <div class="cat"><div class="cat-icon"></div>同城自提</div>
+              </div>
+              <div class="goods-grid">
+                <div class="goods-card">
+                  <div class="goods-img"></div>
+                  <div class="goods-info">
+                    <div class="goods-name">精品二手抓娃娃机 8 成新 支持验机</div>
+                    <div class="price">¥3,980</div>
+                    <div class="goods-meta">已售 42 · 库存 8</div>
+                  </div>
+                </div>
+                <div class="goods-card">
+                  <div class="goods-img"></div>
+                  <div class="goods-info">
+                    <div class="goods-name">商场投放款礼品机 全国物流</div>
+                    <div class="price">¥5,600</div>
+                    <div class="goods-meta">认证 · 可对公</div>
+                  </div>
+                </div>
+              </div>
+              <div class="buy-bar">
+                <div class="icon-btn">🛒<br>购物车</div>
+                <button class="btn cart">加购</button>
+                <button class="btn">立即买</button>
+              </div>
+              <div class="profile">
+                <strong>我的商城</strong>
+                <p style="margin:8px 0 0;color:rgba(255,255,255,.88);font-size:13px;">订单、优惠券、积分和售后入口集中展示。</p>
+              </div>
+              <div class="quick-row">
+                <div class="quick">待付款</div>
+                <div class="quick">待发货</div>
+                <div class="quick">待收货</div>
+                <div class="quick">售后</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

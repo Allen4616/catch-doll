@@ -1,0 +1,17 @@
+// vite.config.ts
+import { defineConfig } from "file:///D:/codex_proj/catch-doll/catch-doll-mini/node_modules/vite/dist/node/index.js";
+import uniPlugin from "file:///D:/codex_proj/catch-doll/catch-doll-mini/node_modules/@dcloudio/vite-plugin-uni/dist/index.js";
+var __vite_injected_original_import_meta_url = "file:///D:/codex_proj/catch-doll/catch-doll-mini/vite.config.ts";
+var uni = uniPlugin.default ?? uniPlugin;
+var vite_config_default = defineConfig({
+  plugins: [uni()],
+  resolve: {
+    alias: {
+      "@": new URL("./src", __vite_injected_original_import_meta_url).pathname
+    }
+  }
+});
+export {
+  vite_config_default as default
+};
+//# sourceMappingURL=data:application/json;base64,ewogICJ2ZXJzaW9uIjogMywKICAic291cmNlcyI6IFsidml0ZS5jb25maWcudHMiXSwKICAic291cmNlc0NvbnRlbnQiOiBbImNvbnN0IF9fdml0ZV9pbmplY3RlZF9vcmlnaW5hbF9kaXJuYW1lID0gXCJEOlxcXFxjb2RleF9wcm9qXFxcXGNhdGNoLWRvbGxcXFxcY2F0Y2gtZG9sbC1taW5pXCI7Y29uc3QgX192aXRlX2luamVjdGVkX29yaWdpbmFsX2ZpbGVuYW1lID0gXCJEOlxcXFxjb2RleF9wcm9qXFxcXGNhdGNoLWRvbGxcXFxcY2F0Y2gtZG9sbC1taW5pXFxcXHZpdGUuY29uZmlnLnRzXCI7Y29uc3QgX192aXRlX2luamVjdGVkX29yaWdpbmFsX2ltcG9ydF9tZXRhX3VybCA9IFwiZmlsZTovLy9EOi9jb2RleF9wcm9qL2NhdGNoLWRvbGwvY2F0Y2gtZG9sbC1taW5pL3ZpdGUuY29uZmlnLnRzXCI7aW1wb3J0IHsgZGVmaW5lQ29uZmlnIH0gZnJvbSAndml0ZSdcclxuaW1wb3J0IHVuaVBsdWdpbiBmcm9tICdAZGNsb3VkaW8vdml0ZS1wbHVnaW4tdW5pJ1xyXG5cclxuY29uc3QgdW5pID0gKHVuaVBsdWdpbiBhcyBhbnkpLmRlZmF1bHQgPz8gKHVuaVBsdWdpbiBhcyBhbnkpXHJcblxyXG5leHBvcnQgZGVmYXVsdCBkZWZpbmVDb25maWcoe1xyXG4gIHBsdWdpbnM6IFt1bmkoKV0sXHJcbiAgcmVzb2x2ZToge1xyXG4gICAgYWxpYXM6IHtcclxuICAgICAgJ0AnOiBuZXcgVVJMKCcuL3NyYycsIGltcG9ydC5tZXRhLnVybCkucGF0aG5hbWVcclxuICAgIH1cclxuICB9XHJcbn0pXHJcblxyXG4iXSwKICAibWFwcGluZ3MiOiAiO0FBQWtULFNBQVMsb0JBQW9CO0FBQy9VLE9BQU8sZUFBZTtBQUR5SyxJQUFNLDJDQUEyQztBQUdoUCxJQUFNLE1BQU8sVUFBa0IsV0FBWTtBQUUzQyxJQUFPLHNCQUFRLGFBQWE7QUFBQSxFQUMxQixTQUFTLENBQUMsSUFBSSxDQUFDO0FBQUEsRUFDZixTQUFTO0FBQUEsSUFDUCxPQUFPO0FBQUEsTUFDTCxLQUFLLElBQUksSUFBSSxTQUFTLHdDQUFlLEVBQUU7QUFBQSxJQUN6QztBQUFBLEVBQ0Y7QUFDRixDQUFDOyIsCiAgIm5hbWVzIjogW10KfQo=

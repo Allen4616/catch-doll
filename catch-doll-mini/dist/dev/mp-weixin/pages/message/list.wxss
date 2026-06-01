@@ -1,0 +1,199 @@
+
+.message-list-page.data-v-b0aea56a {
+  padding-bottom: 40rpx;
+}
+.filter-scroll.data-v-b0aea56a {
+  white-space: nowrap;
+  margin-bottom: 18rpx;
+}
+.filter-row.data-v-b0aea56a {
+  display: flex;
+  gap: 12rpx;
+}
+.filter-chip.data-v-b0aea56a {
+  flex: 0 0 auto;
+  padding: 14rpx 24rpx;
+  color: #667085;
+  background: #fff;
+  border: 1rpx solid #edf0f5;
+  border-radius: 999rpx;
+  font-size: 24rpx;
+  font-weight: 700;
+}
+.filter-chip.active.data-v-b0aea56a {
+  color: #fff;
+  background: #ff5a1f;
+  border-color: #ff5a1f;
+}
+.action-bar.data-v-b0aea56a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18rpx;
+  margin-bottom: 20rpx;
+  padding: 22rpx 24rpx;
+  background: #fff;
+  border: 1rpx solid #edf0f5;
+  border-radius: 8rpx;
+}
+.bar-title.data-v-b0aea56a {
+  color: #1d2939;
+  font-size: 30rpx;
+  font-weight: 800;
+}
+.bar-desc.data-v-b0aea56a {
+  margin-top: 6rpx;
+  color: #98a2b3;
+  font-size: 23rpx;
+}
+.read-all.data-v-b0aea56a {
+  flex: 0 0 auto;
+  color: #ff5a1f;
+  font-size: 25rpx;
+  font-weight: 800;
+}
+.read-all.disabled.data-v-b0aea56a {
+  color: #98a2b3;
+}
+.message-card.data-v-b0aea56a {
+  display: flex;
+  gap: 18rpx;
+  min-height: 120rpx;
+}
+.message-card.unread.data-v-b0aea56a {
+  border-left: 6rpx solid #ff5a1f;
+}
+.message-icon.data-v-b0aea56a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56rpx;
+  height: 56rpx;
+  flex: 0 0 56rpx;
+  color: #fff;
+  background: #2563eb;
+  border-radius: 50%;
+  font-size: 24rpx;
+  font-weight: 800;
+}
+.message-icon.order.data-v-b0aea56a {
+  background: #ff5a1f;
+}
+.message-icon.refund.data-v-b0aea56a {
+  background: #f79009;
+}
+.message-icon.activity.data-v-b0aea56a {
+  background: #12b76a;
+}
+.message-main.data-v-b0aea56a {
+  flex: 1;
+  min-width: 0;
+}
+.message-head.data-v-b0aea56a,
+.message-head-actions.data-v-b0aea56a,
+.message-meta.data-v-b0aea56a,
+.meta-text.data-v-b0aea56a {
+  display: flex;
+  align-items: center;
+  gap: 14rpx;
+}
+.message-head.data-v-b0aea56a {
+  justify-content: space-between;
+}
+.message-title.data-v-b0aea56a {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  color: #1d2939;
+  font-size: 28rpx;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.message-card:not(.unread) .message-title.data-v-b0aea56a {
+  font-weight: 500;
+}
+.message-head-actions.data-v-b0aea56a {
+  flex: 0 0 auto;
+}
+.unread-badge.data-v-b0aea56a {
+  min-width: 56rpx;
+  padding: 6rpx 12rpx;
+  color: #ff5a1f;
+  background: #fff1e8;
+  border-radius: 999rpx;
+  font-size: 20rpx;
+  font-weight: 800;
+  line-height: 1;
+  text-align: center;
+}
+.more-action.data-v-b0aea56a {
+  min-height: 44rpx;
+  padding: 0 12rpx;
+  display: flex;
+  align-items: center;
+  color: #667085;
+  background: #f8fafc;
+  border-radius: 8rpx;
+  font-size: 22rpx;
+  font-weight: 700;
+}
+.message-content.data-v-b0aea56a {
+  display: -webkit-box;
+  overflow: hidden;
+  margin-top: 12rpx;
+  color: #4b5563;
+  font-size: 25rpx;
+  line-height: 38rpx;
+  text-overflow: ellipsis;
+  word-break: break-all;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+.message-card:not(.unread) .message-content.data-v-b0aea56a {
+  color: #98a2b3;
+}
+.message-meta.data-v-b0aea56a {
+  justify-content: space-between;
+  margin-top: 14rpx;
+  color: #98a2b3;
+  font-size: 22rpx;
+}
+.meta-text.data-v-b0aea56a {
+  min-width: 0;
+  flex: 1;
+}
+.detail-link.data-v-b0aea56a {
+  flex: 0 0 auto;
+  color: #ff5a1f;
+  font-size: 22rpx;
+  font-weight: 800;
+}
+.skeleton-list.data-v-b0aea56a {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+.skeleton-card.data-v-b0aea56a {
+  height: 150rpx;
+  background: linear-gradient(90deg, #fff 0%, #f2f4f7 50%, #fff 100%);
+  border: 1rpx solid #edf0f5;
+  border-radius: 8rpx;
+}
+.message-empty.data-v-b0aea56a {
+  margin-top: 120rpx;
+}
+.empty-action.data-v-b0aea56a {
+  width: 240rpx;
+  margin: 24rpx auto 0;
+}
+.bottom-tip.data-v-b0aea56a,
+.bottom-error.data-v-b0aea56a {
+  padding: 24rpx 0;
+  color: #98a2b3;
+  font-size: 24rpx;
+  text-align: center;
+}
+.bottom-error.data-v-b0aea56a {
+  color: #f04438;
+}

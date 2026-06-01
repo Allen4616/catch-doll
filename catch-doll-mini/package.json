@@ -1,0 +1,41 @@
+{
+  "name": "catch-doll-mini",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:mp-weixin": "uni -p mp-weixin",
+    "build:mp-weixin": "uni build -p mp-weixin",
+    "test:transaction": "node scripts/verify-transaction-contract.js",
+    "test:freight": "node scripts/verify-freight-confirm-contract.js",
+    "test:home-decoration": "node scripts/verify-home-decoration-contract.js",
+    "test:category": "node scripts/verify-category-contract.js",
+    "test:checkout": "node scripts/verify-checkout-contract.js",
+    "test:goods-detail": "node scripts/verify-goods-detail-contract.js",
+    "test:cart-edit": "node scripts/verify-cart-edit-contract.js",
+    "test:address-flow": "node scripts/verify-address-flow-contract.js",
+    "test:p1-experience": "node scripts/verify-p1-experience-contract.js",
+    "test:p2-empty-search": "node scripts/verify-p2-empty-search-contract.js",
+    "test:message-center": "node scripts/verify-message-center-contract.js",
+    "test:batch1-transaction-trust": "node scripts/verify-batch1-transaction-trust-contract.js",
+    "dev:h5": "uni",
+    "build:h5": "uni build"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "3.0.0-alpha-5000720260416001",
+    "@dcloudio/uni-components": "3.0.0-alpha-5000720260416001",
+    "@dcloudio/uni-h5": "3.0.0-alpha-5000720260416001",
+    "@dcloudio/uni-mp-weixin": "3.0.0-alpha-5000720260416001",
+    "pinia": "2.1.7",
+    "vue": "npm:@dcloudio/uni-h5-vue@3.0.0-alpha-5000720260416001"
+  },
+  "devDependencies": {
+    "@dcloudio/types": "3.4.28",
+    "@dcloudio/uni-automator": "3.0.0-alpha-5000720260416001",
+    "@dcloudio/uni-cli-shared": "3.0.0-alpha-5000720260416001",
+    "@dcloudio/uni-stacktracey": "3.0.0-alpha-5000720260416001",
+    "@dcloudio/vite-plugin-uni": "3.0.0-alpha-5000720260416001",
+    "typescript": "^5.8.3",
+    "vite": "^5.4.19"
+  }
+}
